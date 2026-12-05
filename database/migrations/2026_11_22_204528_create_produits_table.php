@@ -42,7 +42,9 @@ return new class extends Migration
         ];
 
         foreach ($produits as $p) {
+            
             DB::table('produits')->insert([
+
                 'nom' => $p['title'],
 
                 'ingredients' => json_encode($p['composition'])

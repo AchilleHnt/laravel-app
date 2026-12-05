@@ -2,6 +2,7 @@
 
 use App\Models\Produits;
 use App\Models\Recipe;
+use App\Models\User;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -57,3 +58,14 @@ Route::get('/produits/{id}', function (int $id) {
     return view('produits.show', compact('produit'));
 
 })->name('produits.show');
+
+
+
+Route::get('/users', function () {
+
+    $users = User::all();
+
+   
+    return view('users.index', compact('users'));
+
+})->name('users.index');

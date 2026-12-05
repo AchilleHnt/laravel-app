@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Produits extends Model
 {
@@ -14,4 +15,9 @@ class Produits extends Model
         ];
     }
     
+    public function user() : BelongsTo
+    {
+        return $this->belongsTo(User::class)->withDefault(['name' => "Pas de user"]);
+    }
+
 }

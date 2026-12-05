@@ -48,7 +48,9 @@
                     <x-link-item href="/produits" :active="fnmatch('produits.*', Route::currentRouteName()) ? true : false">
                         Produits
                     </x-link-item>
-
+                    <x-link-item href='/users' :active="fnmatch('users.*', Route::currentRouteName()) ? true : false">
+                        Users
+                    </x-link-item>
                 </ul>
             </nav>
         </div>
