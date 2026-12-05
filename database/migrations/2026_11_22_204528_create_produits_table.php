@@ -15,29 +15,28 @@ return new class extends Migration
         Schema::create('produits', function (Blueprint $table) {
             $table->id();
             $table->string('nom');
-            $table->json('ingredients');
         });
 
         $produits = [
             1 => [
                 'title' => 'Burger Classic',
-                'composition' => ['Pain', 'Steak', 'Salade', 'Tomate', 'Sauce'],
+                // 'composition' => ['Pain', 'Steak', 'Salade', 'Tomate', 'Sauce'],
             ],
             2 => [
                 'title' => 'Pizza Margherita',
-                'composition' => ['Pâte', 'Tomate', 'Mozzarella', 'Basilic'],
+                // 'composition' => ['Pâte', 'Tomate', 'Mozzarella', 'Basilic'],
             ],
             3 => [
                 'title' => 'Salade César',
-                'composition' => ['Laitue', 'Poulet', 'Parmesan', 'Croûtons', 'Sauce César'],
+                // 'composition' => ['Laitue', 'Poulet', 'Parmesan', 'Croûtons', 'Sauce César'],
             ],
             4 => [
                 'title' => 'Sandwich Thon',
-                'composition' => ['Pain', 'Thon', 'Mayonnaise', 'Salade', 'Oignon'],
+                // 'composition' => ['Pain', 'Thon', 'Mayonnaise', 'Salade', 'Oignon'],
             ],
             5 => [
                 'title' => 'Omelette',
-                'composition' => ['Œufs', 'Oignon', 'Poivre', 'Sel', 'Huile'],
+                // 'composition' => ['Œufs', 'Oignon', 'Poivre', 'Sel', 'Huile'],
             ],
         ];
 
@@ -47,8 +46,7 @@ return new class extends Migration
 
                 'nom' => $p['title'],
 
-                'ingredients' => json_encode($p['composition'])
-            ]);
+           ]);
         };
 
     }

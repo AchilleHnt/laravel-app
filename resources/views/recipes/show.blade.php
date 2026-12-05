@@ -11,7 +11,7 @@
             @foreach($recipe->ingredients as $ingredient)
                 <li class="flex items-center gap-3 text-gray-600 bg-gray-50 p-3 rounded-lg">
                     <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
-                    {{ $ingredient }}
+                    {{ $ingredient->name }}
                 </li>
             @endforeach
         </ul>

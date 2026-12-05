@@ -15,22 +15,19 @@ return new class extends Migration
         Schema::create('recipes', function (Blueprint $table) {
             $table->id();
             $table->string('title');
-            $table->json('ingredients');
             $table->timestamps();
         });
 
         $recipes = [
             1 => [
-                'title' => 'Spaghetti Bolognaise',
-                'ingredients' => ['Spaghetti', 'Viande hachée', 'Sauce tomate']
+                'title' => 'Spaghetti Bolognaise'
             ],
             2 => [
-                'title' => 'Salade César',
-                'ingredients' => ['Laitue', 'Poulet grillé', 'Croûtons']
+                'title' => 'Salade César'
+                
             ],
             3 => [
-                'title' => 'Omelette au fromage',
-                'ingredients' => ['Œufs', 'Fromage râpé', 'Beurre']
+                'title' => 'Omelette au fromage'
             ]
         ];
 
@@ -38,9 +35,8 @@ return new class extends Migration
 
             DB::table('recipes')->insert([
 
-                'title' => $recipe['title'],
+                'title' => $recipe['title']
                 
-                'ingredients' => json_encode($recipe['ingredients'])
             ]);
         };
        

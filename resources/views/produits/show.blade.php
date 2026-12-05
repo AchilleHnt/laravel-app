@@ -6,14 +6,7 @@
             La produit est : <span class="text-blue-600">{{ $produit->nom}}</span>
         </h1>
 
-        <ul class="space-y-3">
-            @foreach($produit->ingredients as $p)
-                <li class="flex items-center gap-3 text-gray-600 bg-gray-50 p-3 rounded-lg">
-                    <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
-                    {{ $p }}
-                </li>
-            @endforeach
-        </ul>
+        <p> Le produit appartient à : {{ $user->name}}</p>
 
     </div>
 
