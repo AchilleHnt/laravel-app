@@ -5,7 +5,7 @@
         <h1 class="text-2xl font-bold text-gray-800 mb-6">
             La recette est : <span class="text-blue-600">{{ $recipe->title }}</span>
         </h1>
-        <h3>La recette est fait par utilisateur {{ $recipe->user_id }}</h3>
+        <h3>La recette est fait par utilisateur {{ $user->name}}</h3>
 
         <ul class="space-y-3">
             @foreach($recipe->ingredients as $ingredient)

@@ -16,9 +16,9 @@ class Produits extends Model
         ];
     }
     
-    public function user() : BelongsTo
+    public function users() : BelongsToMany
     {
-        return $this->belongsTo(User::class)->withDefault(['name' => "Pas de user"]);
+        return $this->belongsToMany(User::class);
     }
 
 }

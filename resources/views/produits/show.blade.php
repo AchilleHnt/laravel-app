@@ -6,7 +6,16 @@
             La produit est : <span class="text-blue-600">{{ $produit->nom}}</span>
         </h1>
 
-        <p> Le produit appartient à : {{ $user->name}}</p>
+
+        <h2 class="text-2xl text-black-500 mb-7">Liste des Utilisateurs</h2>
+
+        @forelse ($user as $u)
+            <li>{{ $u->name }} ({{ $u->email }})</li>
+        @empty
+        <li>Aucun utilisateur n'a encore acheté ce produit.</li>
+        @endforelse
+
+        {{-- <p> Le produit appartient à : {{ $user->name}}</p> --}}
 
     </div>
 
