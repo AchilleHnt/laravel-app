@@ -17,7 +17,7 @@
                 <td>{{ $key }}</td>
                 <td>{{ $user['name'] }}</td>
                 <td>{{ $user['email'] }}</td>
-                {{-- <td><a href="{{ route('users.show',$user->id) }}" class="underline text-blue-500">Voir</a></td> --}}
+                 <td><a href="{{ route('users.show',$user->id) }}" class="underline text-blue-500">Voir</a></td>
             </tr>
         @endforeach
     </tbody>
